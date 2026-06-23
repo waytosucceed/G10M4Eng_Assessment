@@ -1,0 +1,200 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    
+  {
+    "heading": "Active and Passive Voice",
+    "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which of the following correctly transforms the following active sentence into passive voice?<br><b><i>\"The committee should review the safety regulations immediately.\"</i></b>",
+    "options": [
+      { "text": "The safety regulations should reviewed by the committee immediately." },
+      { "text": "The safety regulations should be reviewed by the committee immediately." },
+      { "text": "The safety regulations should have been reviewed by the committee immediately." },
+      { "text": "The safety regulations should be reviewing by the committee immediately." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "A teacher writes this sentence on the board:<br><b><i>\"The professor might have misplaced the examination papers.\"</i></b><br>She asks two students to convert it into passive voice.<br>Dev writes: <b><i>\"The examination papers might have been misplaced by the professor.\"</i></b><br>Priya writes: <b><i>\"The examination papers might be misplaced by the professor.\"</i></b><br>Which student got it right?",
+    "options": [
+      { "text": "Only Dev" },
+      { "text": "Only Priya" },
+      { "text": "Both Dev and Priya" },
+      { "text": "Neither Dev nor Priya" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of the following sentences uses the get-passive?",
+    "options": [
+      { "text": "The annual report was submitted to the board before the deadline." },
+      { "text": "The treaty was signed by both governments in a formal ceremony." },
+      { "text": "He got promoted to senior manager after only two years with the company." },
+      { "text": "The findings were confirmed by the research team after three years of study." }
+    ],
+    "answer": 2
+  }
+]
+  },
+  {
+    "heading": "Direct and Indirect Speech",
+    "questions": [
+  {
+    "questionNo": 4,
+    "question": "A student writes this sentence in her story:<br><b><i>\"are you planning to come to the meeting?\" she asked politely.</i><br>Her teacher tells her there is one error. Which option corrects it?</b>",
+    "options": [
+      { "text": "\"Are you planning to come to the meeting\"? she asked politely." },
+      { "text": "\"Are you planning to come to the meeting?\" she asked politely." },
+      { "text": "\"Are you planning to come to the meeting?\" She asked politely." },
+      { "text": "\"are you planning to come to the meeting?\" she asked politely." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Read the following sentence and fill in the blank so it transforms to indirect speech correctly.<br><b><i>\"I have been studying for this exam all week,\" said Leila.</i><br><br>Leila said that she _______ for that exam all week.</b>",
+    "options": [
+      { "text": "has been studying" },
+      { "text": "had been studying" },
+      { "text": "was studying" },
+      { "text": "studied" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A student converts the following sentence into indirect speech:<br><i>\"We have not received any response yet,\" said the managers.</i><br>The student writes:<br><b><i>The managers said that we had not received any response yet.</i><br>This was incorrect. Which option correctly rewrites it?</b>",
+    "options": [
+      { "text": "The managers said that we had not received any response yet." },
+      { "text": "The managers said that them had not received any response yet." },
+      { "text": "The managers said that they had not received any response yet." },
+      { "text": "The managers said that they have not received any response yet." }
+    ],
+    "answer": 2
+  }
+]
+  },
+  {
+    "heading": "Poetic Devices",
+    "questions": [
+  {
+    "questionNo": 7,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Which poetic device is most prominent in the following lines?<br><b><i>\"Like trains of cars on tracks of plush,\"</i></b>",
+    "options": [
+      { "text": "Metaphor" },
+      { "text": "Personification" },
+      { "text": "Simile" },
+      { "text": "Alliteration" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Which of the following lines uses imagery most strongly?",
+    "options": [
+      { "text": "\"Like trains of cars on tracks of plush\"" },
+      { "text": "\"While he, victorious, tilts away\"" },
+      { "text": "\"His feet are shod with gauze, / His helmet is of gold; / His breast, a single onyx / With chrysoprase, inlaid\"" },
+      { "text": "\"His labor is a chant, / His idleness a tune\"" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Which poetic device is used in the following lines?<br><b><i>\"His labor is a chant,<br>His idleness a tune\"</i>",
+    "options": [
+      { "text": "Simile" },
+      { "text": "Personification" },
+      { "text": "Alliteration" },
+      { "text": "Metaphor" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Throughout the poem, the bee is described using words such as \"victorious,\" \"tilts,\" \"vanquish,\" \"assault,\" and \"chivalry.\" What does this extended metaphor (military imagery) most likely suggest about the bee?",
+    "options": [
+      { "text": "The bee is portrayed as a destructive and dangerous creature that harms the flowers it visits." },
+      { "text": "The bee is elevated to the status of a noble warrior on a purposeful quest, moving from bloom to bloom with honour and power." },
+      { "text": "The bee is being compared to a soldier who fights without reason or direction." },
+      { "text": "The military language is used to highlight the contrast between the bee's small size and the vast world around it." }
+    ],
+    "answer": 1
+  }
+]
+  },
+  {
+    "heading": "Poetry Analysis",
+    "questions": [
+  {
+    "questionNo": 11,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Why did the poet likely pick the title <i>\"The Bee\"</i>?",
+    "options": [
+      { "text": "The poem is a factual description of a bee's physical characteristics." },
+      { "text": "The poem will closely observe a small creature in a way that reveals something larger about the natural world." },
+      { "text": "The poem is about the dangers of bee stings." },
+      { "text": "The poem is about beekeeping and honey production." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Read the following lines:<br><i>\"Like trains of cars on tracks of plush,<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry\"</i><br>What is the speaker literally doing in these lines?</b>",
+    "options": [
+      { "text": "Watching a bee build its hive among the flowers." },
+      { "text": "Listening to a bee move steadily among the flowers." },
+      { "text": "Describing a swarm of bees attacking a garden." },
+      { "text": "Observing bees travelling together in a long line." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "Which poetic device is most obvious in the following lines (taking the entire poem into context)?<br><b><i>\"While he, victorious, tilts away<br>To vanquish other blooms\"</i></b>",
+    "options": [
+      { "text": "Simile" },
+      { "text": "Imagery" },
+      { "text": "Personification" },
+      { "text": "Alliteration" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "What is the rhyme scheme of the following stanza?<br><b><i>\"His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee's experience<br>Of clovers and of noon!\"</i></b>",
+    "options": [
+      { "text": "AABB" },
+      { "text": "ABAB" },
+      { "text": "ABBA" },
+      { "text": "ABCB" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "story": "<b style='font-size:2.5rem'>The Bee</b> By Emily Dickinson<br><br>Like trains of cars on tracks of plush<br>I hear the level bee:<br>A jar across the flowers goes,<br>Their velvet masonry<br> <br>Withstands until the sweet assault<br>Their chivalry consumes,<br>While he, victorious, tilts away<br>To vanquish other blooms.<br> <br>His feet are shod with gauze,<br>His helmet is of gold;<br>His breast, a single onyx<br>With chrysoprase, inlaid.<br> <br>His labor is a chant,<br>His idleness a tune;<br>Oh, for a bee’s experience<br>Of clovers and of noon!",
+    "question": "After reading the entire poem, what seems to be the deeper meaning?",
+    "options": [
+      { "text": "Bees are more industrious and disciplined than any other creature in nature." },
+      { "text": "The natural world operates according to a strict code of honour and duty." },
+      { "text": "Even the smallest creatures live lives of beauty and purpose that are worthy of human admiration and longing." },
+      { "text": "Nature is indifferent to human observation and feeling." }
+    ],
+    "answer": 2
+  }
+]
+  }
+  ]
+}
